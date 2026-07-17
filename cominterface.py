@@ -12,10 +12,10 @@ ctk.set_appearance_mode("dark")
 def conectar_banco():
 
     return psycopg2.connect(
-        host="localhost",
-        user="root",
-        password="root",
-        database="meu_jogos"
+        host="*****",
+        user="*****",
+        password="******",
+        database="******"
     )
 
 
