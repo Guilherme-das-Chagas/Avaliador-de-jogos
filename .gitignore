@@ -1,0 +1,14 @@
+# Arquivos e pastas gerados automaticamente
+__pycache__/
+*.pyc
+*.spec
+build/
+dist/
+*.exe
+
+# Banco de dados local
+*.sql
+*.db
+
+# Configurações de ambiente
+.env
